@@ -1,0 +1,26 @@
+wait(0.1)
+game.StarterGui:SetCore("SendNotification",  {
+Title = "تم التفعيل" :
+Text = " تم تفعيل السكربت"; -- ARAB TEAM --
+Duration = 5;
+})
+
+
+
+local Library = loadstring(game:HttpGet("https://raw.githubusercontent.com/xHeptc/Kavo-UI-Library/main/source.lua
+local Window = Library.CreateLib("zuois7", "BloodTheme")
+local Tab = Window:NewTab("ادم سكربت")
+local Section = Tab:NewSection("سكربت ادم مشمش")
+Section:NewButton("ادم مشمش", "عمكم اسطورتكم", function()
+    print("Clicked")loadstring(game:HttpGet('https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source'))()end)
+
+
+local Tab = Window:NewTab("تحكم ب شخصيه")
+local Section = Tab:NewSection("تحكم ب شخصيه")
+Section:NewSlider("سرعة", "سرعت الشخصية", 500, 0, function(s) -- 500 (MaxValue) | 0 (MinValue)
+    game.Players.LocalPlayer.Character.Humanoid.WalkSpeed = s
+end)
+
+Section:NewSlider("نط", "نط شخصية", 500, 0, function(s) -- 500 (MaxValue) | 0 (MinValue)
+    game.Players.LocalPlayer.Character.Humanoid.jumpPower = s
+end)--ARAB TEAM--
